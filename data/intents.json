@@ -1,0 +1,72 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey", "good morning", "good evening"],
+      "responses": [
+        "Hello! How can I help you today?",
+        "Hi there! How may I assist you?",
+        "Hey! What can I do for you today?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "goodbye", "see you later"],
+      "responses": [
+        "Goodbye! Have a great day!",
+        "See you soon!",
+        "Thanks for chatting!"
+      ]
+    },
+    {
+      "tag": "order_status",
+      "patterns": [
+        "where is my order",
+        "track my order",
+        "order status",
+        "check my order"
+      ],
+      "responses": [
+        "Please provide your order ID so I can check the status.",
+        "Sure! Share your order number please."
+      ]
+    },
+    {
+      "tag": "refund",
+      "patterns": [
+        "refund policy",
+        "i want a refund",
+        "return my order",
+        "money back"
+      ],
+      "responses": [
+        "You can request a refund within 30 days of purchase.",
+        "Our refund policy allows returns within 30 days."
+      ]
+    },
+    {
+      "tag": "pricing",
+      "patterns": [
+        "what are your prices",
+        "pricing plans",
+        "cost of service"
+      ],
+      "responses": [
+        "Our pricing depends on the product. Please check our pricing page.",
+        "Could you tell me which product you're interested in?"
+      ]
+    },
+    {
+      "tag": "support",
+      "patterns": [
+        "contact support",
+        "i need help",
+        "talk to human"
+      ],
+      "responses": [
+        "You can contact support at support@example.com",
+        "Our support team will assist you shortly."
+      ]
+    }
+  ]
+}
